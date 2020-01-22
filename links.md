@@ -46,3 +46,13 @@
 20. [https://www.g9toengineering.com/MechatronicsStudio/SelfBalancingPlatform.htm](https://www.g9toengineering.com/MechatronicsStudio/SelfBalancingPlatform.htm)
 
 21. [http://www.diva-portal.org/smash/get/diva2:916229/FULLTEXT01.pdf](http://www.diva-portal.org/smash/get/diva2:916229/FULLTEXT01.pdf)
+
+22. [https://www.dnatechindia.com/arduino-self-stabilizing-platform.html](https://www.dnatechindia.com/arduino-self-stabilizing-platform.html)
+
+23. [https://hackster.imgix.net/uploads/cover_image/file/133603/FullSizeRender%206.jpg?auto=compress%2Cformat&w=900&h=675&fit=min](https://hackster.imgix.net/uploads/cover_image/file/133603/FullSizeRender%206.jpg?auto=compress%2Cformat&w=900&h=675&fit=min)
+
+24. [https://www.amazon.in/VIVE-Balance-Board-Skateboard-Gymnastics/dp/B075Y27ZFK](https://www.amazon.in/VIVE-Balance-Board-Skateboard-Gymnastics/dp/B075Y27ZFK)
+
+25. [https://www.slideshare.net/adeelaaslam1/ppt-two-wheel-self-balancing-robot](https://www.slideshare.net/adeelaaslam1/ppt-two-wheel-self-balancing-robot)
+
+26. [https://link.springer.com/chapter/10.1007/11536444_29](https://link.springer.com/chapter/10.1007/11536444_29)
